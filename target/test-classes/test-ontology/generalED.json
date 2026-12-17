@@ -1,0 +1,11 @@
+[
+  {
+    "body": "Q(x) :- :Professor(x).",
+    "head": "Q(x) :- :teaches(x, y)."
+  },
+  {
+    "body": "Q(x) :- :Professor(x), :knows(x,y).",
+    "head": "Q(x) :- ."
+  }
+
+]

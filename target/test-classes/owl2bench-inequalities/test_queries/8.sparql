@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x ?e WHERE { ?x :hasEmailAddress ?e . ?x rdf:type :Student. ?x :hasMajor :Statistics. }

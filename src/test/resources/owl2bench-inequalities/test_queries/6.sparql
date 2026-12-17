@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x ?d WHERE {?x :hasMajor ?d .  ?x :hasBirthYear "2001"^^xsd:integer. }

@@ -1,0 +1,22 @@
+[
+	{
+		"winner": ":A",
+		"looser": ":B"
+	},
+	{
+		"winner": ":B",
+		"looser": ":C"
+	},
+	{
+		"winner": ":C",
+		"looser": ":D"
+	},
+	{
+		"winner": ":D",
+		"looser": ":E"
+	},
+	{
+		"winner": ":E",
+		"looser": ":F"
+	}
+]

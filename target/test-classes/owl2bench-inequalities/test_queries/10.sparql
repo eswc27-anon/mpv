@@ -1,0 +1,1 @@
+SELECT DISTINCT ?a ?b WHERE { ?a rdf:type :Student . ?b rdf:type :Student .  ?a :hasCollaborationWith ?b. }

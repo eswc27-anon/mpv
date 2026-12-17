@@ -1,0 +1,14 @@
+[
+  {
+    "body": "Q(x,y) :- :hasCollaborationWith(x,y), :Student(x) .",
+    "head": "Q(x,y) :- ."
+  },
+  {
+    "body": "Q(x,y,z) :- :isAdvisedBy(x,y), :hasMasterDegreeFrom(x, z) .",
+    "head": "Q(x,y,z) :- :hasMajor(x, <http://benchmark/OWL2Bench#ComputerScience>)."
+  },
+  {
+    "body": "Q(x,y) :- :teachesCourse(x,y), :FullProfessor(x) .",
+    "head": "Q(x,y) :- :hasDoctoralDegreeFrom(x, <http://benchmark/OWL2Bench#U2>)."
+  }
+]

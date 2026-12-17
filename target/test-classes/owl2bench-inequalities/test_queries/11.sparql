@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x ?tel ?grade ?birth WHERE {?x :isSupportingStaffOf ?y. ?x :hasTelephone ?tel. ?x :hasJobGrade ?grade. ?x :hasBirthYear ?birth.}

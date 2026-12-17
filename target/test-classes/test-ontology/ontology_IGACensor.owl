@@ -1,0 +1,13 @@
+Prefix(:=<http://example.org/my-ontology#>)
+
+Ontology(<http://example.org/my-ontology>
+
+    Declaration(Class(:Professor))
+
+
+    Declaration(ObjectProperty(:knows))
+
+    Declaration(ObjectProperty(:teaches))
+
+
+)

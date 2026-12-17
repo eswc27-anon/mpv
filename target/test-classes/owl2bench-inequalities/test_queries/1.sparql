@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x WHERE { ?x  rdf:type :Student}

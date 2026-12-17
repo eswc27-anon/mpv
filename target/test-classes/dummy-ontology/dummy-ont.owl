@@ -1,0 +1,19 @@
+Prefix(:=<http://example.org/my-ontology#>)
+
+Ontology(<http://example.org/my-ontology>
+	Declaration(Class(:A))
+	Declaration(Class(:B))
+	Declaration(Class(:C))
+	Declaration(Class(:D))
+	Declaration(Class(:E))
+	Declaration(Class(:F))
+	Declaration(Class(:Ind))
+
+	Declaration(ObjectProperty(:R))
+	Declaration(ObjectProperty(:S))
+	Declaration(ObjectProperty(:T))
+
+	Declaration(DataProperty(:J))
+	Declaration(DataProperty(:K))
+	Declaration(DataProperty(:L))
+)

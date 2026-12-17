@@ -1,0 +1,4 @@
+SELECT ?x
+WHERE {
+    ?x a :A .
+}

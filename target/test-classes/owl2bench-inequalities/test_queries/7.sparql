@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x ?y WHERE { ?x :isStudentOf ?y . ?y:isPartOf ?z . ?z :hasCollegeDiscipline :Engineering }

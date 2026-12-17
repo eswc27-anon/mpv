@@ -1,0 +1,46 @@
+[
+  {
+    "body" : "Q(x,y) :- :takesCourse(x,y).",
+    "head" : "Q(x,y) :- :hasGivenConsent(x, c)."
+  },
+  {
+    "body" : "Q(x,y) :- :hasMajor(x, y), :hasGivenConsent(x, 'none').",
+    "head" : "Q(x,y) :- ."
+  },
+  {
+    "body" : "Q(x,y) :- :hasMajor(x,y), :TeachingAssistant(x).",
+    "head" : "Q(x,y) :- :hasGivenConsent(x, c)."
+  },
+  {
+    "body" : "Q(x,y) :- :hasDegreeFrom(x,y), :Student(x).",
+    "head" : "Q(x,y) :- :hasGivenConsent(x, c)."
+  },
+  {
+    "body" : "Q(x,y,c) :- :hasDegreeFrom(x, y), :hasGivenConsent(x, c), c != 'total'.",
+    "head" : "Q(x,y,c) :- ."
+  },
+  {
+    "body" : "Q(x,j) :- :isSupportingStaffOf(x,y), :hasTelephone(x, t), :hasJobGrade(x, j).",
+    "head" : "Q(x,j) :- j > 3."
+  },
+  {
+    "body" : "Q(a,b,ba,bb) :- :hasCollaborationWith(a, b), :hasBirthYear(a, ba), :hasBirthYear(b,bb).",
+    "head" : "Q(a,b,ba,bb) :- ba < 2005, bb < 2005."
+  },
+  {
+    "body" : "Q(x,b,e) :- :TeachingAssistant(x), :hasBirthYear(x, b), :hasEmailAddress(x, e), b > 2007.",
+    "head" : "Q(x,b,e) :- ."
+  },
+  {
+    "body" : "Q(x,b,t) :- :TeachingAssistant(x), :hasBirthYear(x, b), :hasTelephone(x, t), b > 2005.",
+    "head" : "Q(x,b,t) :- ."
+  },
+  {
+    "body" : "Q(x,y,c) :- :takesCourse(x, y), :hasGivenConsent(x, c), c != 'total', c != 'partial'.",
+    "head" : "Q(x,y,c) :- ."
+  },
+  {
+    "body" : "Q(x,b,t) :- :Student(x), :hasBirthYear(x, b), :hasTelephone(x, t), b > 2005.",
+    "head" : "Q(x,b,t) :- :hasGivenConsent(x, 'total')."
+  }
+]

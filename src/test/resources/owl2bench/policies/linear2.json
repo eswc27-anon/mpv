@@ -1,0 +1,42 @@
+[
+  {
+    "body": "Q(x) :- :Professor(x) .",
+    "head": "Q(x) :- :Woman(x)."
+  },
+  {
+    "body": "Q(x, y) :- :teachesCourse(x,y) .",
+    "head": "Q(x, y) :- :FullProfessor(x), :ElectiveCourse(y)."
+  },
+  {
+    "body": "Q(x) :- :FullProfessor(x) .",
+    "head": "Q(x) :- :hasWork(x, y), :TeachingCourse(y)."
+  },
+  {
+    "body": "Q(x, y) :- :hasCollaborationWith(x,y) .",
+    "head": "Q(x, y) :- :Professor(y)."
+  },
+  {
+    "body": "Q(x, y) :- :hasSameHomeTownWith(x,y) .",
+    "head": "Q(x, y) :- :knows(x, y)."
+  },
+  {
+    "body": "Q(x, y) :- :knows(x, y).",
+    "head": "Q(x, y) :- :isAdvisedBy(z, y), :Professor(y)."
+  },
+  {
+    "body": "Q(x, y) :- :hasAdvisor(x,y) .",
+    "head": "Q(x, y) :- :Professor(y), :hasMasterDegreeFrom(y, z)."
+  },
+  {
+    "body": "Q(x, y) :- :hasMasterDegreeFrom(x, y).",
+    "head": "Q(x, y) :- :hasMajor(x, <http://benchmark/OWL2Bench#Chemistry>)."
+  },
+  {
+    "body": "Q(x, y) :- :teachesCourse(x,y).",
+    "head": "Q(x, y) :- :hasFaculty(z, y), :FullProfessor(y)."
+  },
+  {
+    "body": "Q(x) :- :knows(x,y).",
+    "head": "Q(x) :- :Professor(x)."
+  }
+]

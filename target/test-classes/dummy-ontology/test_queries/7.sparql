@@ -1,0 +1,4 @@
+ASK
+WHERE {
+    ?x a :A .
+}

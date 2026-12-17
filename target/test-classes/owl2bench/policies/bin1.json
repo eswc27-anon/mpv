@@ -1,0 +1,26 @@
+[
+  {
+    "body": "Q(x) :- :Person(x) .",
+    "head": "Q(x) :- :Employee(x)."
+  },
+  {
+    "body": "Q(x,y) :- :hasAlumnus(x,y) .",
+    "head": "Q(x,y) :- :hasMasterDegreeFrom(y,x)."
+  },
+  {
+    "body": "Q(x) :- :hasCollaborationWith(x,y) .",
+    "head": "Q(x) :- :Professor(x)."
+  },
+  {
+    "body": "Q(x) :- :hasSameHomeTownWith(x,y) .",
+    "head": "Q(x) :- :Employee(x)."
+  },
+  {
+    "body": "Q(x) :- :knows(x,y) .",
+    "head": "Q(x) :- :Professor(x)."
+  },
+  {
+    "body": "Q(y) :- :knows(x,y) .",
+    "head": "Q(y) :- :Professor(y)."
+  }
+]

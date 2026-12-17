@@ -1,0 +1,6 @@
+To generate the ABox:
+	java -jar OWL2Bench.jar N QL
+	where N is the number of universities
+
+For converting the ABox ABox in SQL:
+	python convert.py OWL2QL-N.owl -o abox-N.sql

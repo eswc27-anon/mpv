@@ -1,0 +1,26 @@
+[
+  {
+    "body": "Q(x) :- :Employee(x) .",
+    "head": "Q(x) :- :Person(x)."
+  },
+  {
+    "body": "Q(x) :- :Student(x) .",
+    "head": "Q(x) :- :Person(x)."
+  },
+  {
+    "body": "Q(x) :- :hasCollaborationWith(x,y) .",
+    "head": "Q(x) :- :Professor(x)."
+  },
+  {
+    "body": "Q(x, y) :- :hasSameHomeTownWith(x,y) .",
+    "head": "Q(x, y) :- :Employee(x), :Professor(y)."
+  },
+  {
+    "body": "Q(x, y) :- :knows(x,y) .",
+    "head": "Q(x, y) :- :Person(x), :Person(y) ."
+  },
+  {
+    "body": "Q(x) :- :Student(x) .",
+    "head": "Q(x) :- :attends(x,y) ."
+  }
+]

@@ -1,0 +1,1 @@
+SELECT DISTINCT ?x ?y ?z WHERE{?x rdf:type :TeachingAssistant. ?x :hasTelephone ?y. ?z :hasAuthor ?x.}

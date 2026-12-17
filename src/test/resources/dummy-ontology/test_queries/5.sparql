@@ -1,0 +1,7 @@
+SELECT ?y ?x
+WHERE {
+    ?x a :B .
+    ?x :R ?y .
+    ?x :S ?z .
+    ?y :T ?w .
+}

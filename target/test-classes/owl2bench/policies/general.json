@@ -1,0 +1,46 @@
+[
+  {
+    "body": "Q(x, y) :- :knows(x, y), :Woman(x).",
+    "head": "Q(x, y) :- :hasSameHomeTownWith(x, y), :hasDoctoralDegreeFrom(x, z)."
+  },
+  {
+    "body": "Q(x, y) :- :hasSameHomeTownWith(x, y), :Woman(x).",
+    "head": "Q(x, y) :- :hasCollaborationWith(x, y), :knows(x, y)."
+  },
+  {
+    "body": "Q(x) :- :Woman(x).",
+    "head": "Q(x) :- :knows(x, y), :hasMasterDegreeFrom(x, z)."
+  },
+  {
+    "body": "Q(x, y) :- :ScienceStudent(x), :hasAdvisor(x, y).",
+    "head": "Q(x, y) :- :Professor(y), :hasMasterDegreeFrom(y, z)."
+  },
+  {
+    "body": "Q(x) :- :isAdvisedBy(x, y).",
+    "head": "Q(x) :- :Woman(x)."
+  },
+  {
+    "body": "Q(x) :- :hasCollaborationWith(x, y), :Professor(x).",
+    "head": "Q(x) :- :hasAdvisor(z, x)."
+  },
+  {
+    "body": "Q(x, z) :- :isPartOf(x, z), :hasCollegeDiscipline(z, d).",
+    "head": "Q(x, z) :- :hasProgram(x, p)."
+  },
+  {
+    "body": "Q(x, y) :- :FullProfessor(y), :isAdvisedBy(x, y).",
+    "head": "Q(x, y) :- :teachesCourse(y,z)."
+  },
+  {
+    "body": "Q(x, y) :- :isAffiliatedOrganizationOf(x, y).",
+    "head": "Q(x, y) :- :hasCollegeDiscipline(x, <http://benchmark/OWL2Bench#Science>)."
+  },
+  {
+    "body": "Q(x) :- :teachesCourse(x, y), :hasMasterDegreeFrom(x, u).",
+    "head": "Q(x) :- :hasDoctoralDegreeFrom(x, v)."
+  },
+  {
+    "body": "Q(x) :- :Faculty(x), :hasCollaborationWith(x, y).",
+    "head": "Q(x) :- :Woman(x)."
+  }
+]
